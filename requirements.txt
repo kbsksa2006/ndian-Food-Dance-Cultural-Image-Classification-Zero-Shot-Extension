@@ -1,0 +1,8 @@
+torch
+torchvision
+open_clip_torch
+scikit-learn
+matplotlib
+pillow
+numpy
+streamlit
